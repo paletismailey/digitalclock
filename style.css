@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #77b9be, #d62aa8, #caac50);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+#clock {
+    font-size: 80px;
+    color: #ffffff;
+    padding: 25px 50px;
+
+    /* Glass effect */
+    background: rgba(92, 21, 173, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+
+    border: 1px solid rgba(25, 137, 175, 0.3);
+
+    box-shadow: 0 8px 32px rgba(202, 46, 46, 0.3);
+
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
